@@ -1,0 +1,29 @@
+body {
+  background: #0b0f2a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.kotak-jam {
+  background: #1a2340;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 25px cyan;
+}
+
+#tanggal {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+#jam {
+  color: cyan;
+  font-size: 60px;
+  font-weight: bold;
+  text-shadow: 0 0 10px cyan;
+}
